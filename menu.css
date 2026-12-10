@@ -1,0 +1,159 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+
+body {
+    background-color: #F2F4F7;
+    color: #1F2937;
+    background-image: url(img/img.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column; 
+}
+section{
+    margin: auto;
+}
+
+header.menu {
+    width: 100%;
+    background: linear-gradient(90deg, #004B87 0%, #002F56 100%);
+    border-bottom: 5px solid #E30613;
+    padding: 14px 48px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 4px 16px rgba(0, 47, 86, 0.2);
+}
+
+.logo {
+    height: 44px;
+    width: auto;
+    object-fit: contain;
+    background-color: #FFFFFF;
+    padding: 6px 14px;
+    border-radius: 8px;
+}
+
+nav.menu {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+nav.menu a {
+    text-decoration: none;
+    color: #FFFFFF;
+    font-weight: 600;
+    font-size: 0.95rem;
+    padding: 10px 16px;
+    border-radius: 8px;
+    transition: background-color 0.2s ease;
+}
+
+nav.menu a:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+nav.menu a.active {
+    background-color: #E30613;
+    color: #FFFFFF;
+}
+
+
+main.conteudo {
+    flex: 1;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+
+section.agendamento {
+    background-color: #FFFFFF;
+    width: 100%;
+    max-width: 460px;
+    padding: 36px 32px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    border-top: 6px solid #E30613;
+}
+
+section.agendamento h1 {
+    font-size: 1.45rem;
+    font-weight: 800;
+    color: #004B87;
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+section.agendamento form {
+    display: flex;
+    flex-direction: column;
+}
+
+section.agendamento label {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: #1F2937;
+    margin-bottom: 6px;
+}
+
+section.agendamento input {
+    width: 95%;
+    padding: 12px 14px;
+    margin-bottom: 18px;
+    border: 1.5px solid #D1D5DB;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    color: #1F2937;
+    background-color: #FFFFFF;
+}
+
+section.agendamento input:focus {
+    outline: none;
+    border-color: #E30613;
+    box-shadow: 0 0 0 3px rgba(227, 6, 19, 0.15);
+}
+
+section.agendamento button {
+    background-color: #E30613;
+    border: none;
+    border-radius: 8px;
+    margin-top: 8px;
+    cursor: pointer;
+    overflow: hidden;
+    transition: background-color 0.2s;
+}
+
+section.agendamento button:hover {
+    background-color: #B5040E;
+}
+
+section.agendamento button a {
+    display: block;
+    width: 100%;
+    padding: 14px 20px;
+    color: #FFFFFF;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 1rem;
+}
+
+@media (max-width: 768px) {
+    header.menu {
+        flex-direction: column;
+        padding: 16px 20px;
+        gap: 14px;
+    }
+
+    nav.menu {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
